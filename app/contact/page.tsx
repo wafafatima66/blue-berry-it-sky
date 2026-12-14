@@ -116,7 +116,10 @@ export default function ContactPage() {
                 <span className="font-semibold">Contact:</span> Fuad Bin Ansar, Proprietor & CEO
               </div>
               <div>
-                <span className="font-semibold">Phone:</span> +880 163318000,  <span> +880 1714072230 </span>
+                <span className="font-semibold">Phone:</span> +880 1633180008
+              </div>
+               <div>
+                <span className="font-semibold">WhatsApp:</span> +880 1714072230
               </div>
               <div>
                 <span className="font-semibold">Address:</span> Barun Bhaban, Plot-15, Gulshan-2, Dhaka-1212
